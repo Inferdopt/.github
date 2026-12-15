@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="inferdopt: we help companies procure software, together with them and their IT partners, on one open runtime." src="assets/banner-light.png">
+  <img alt="inferdopt: helping companies procure software" src="assets/banner-light.png">
 </picture>
 
-**We help companies procure software.** Together with them and their IT partners, on one open runtime.
+**Helping companies procure software**
 
 | | |
 |---|---|
