@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="inferdopt: we build business apps with companies. The runtime that runs them is moving into the open, step by step." src="assets/banner-light.png">
+  <img alt="inferdopt: we help companies procure software. The runtime that runs it is moving into the open, step by step." src="assets/banner-light.png">
 </picture>
 
-We're Lasse and Eric. inferdopt builds business apps together with companies: each role gets the tools it needs, connected to the programs the company already runs.
+We're Lasse and Eric. inferdopt helps companies procure software: the apps each role needs, connected to the programs the company already runs.
 
-We are moving the part that runs those apps into the open. You and your IT partner can read how it works, follow every change, and later run it without us.
+We are moving the part that runs this software into the open. You and your IT partner can read how it works, follow every change, and later run it without us.
 
 ### Open repositories
 
